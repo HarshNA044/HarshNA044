@@ -92,11 +92,6 @@ class Harsh:
 - 📜 Introduction to Figma (Simplilearn)
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=HarshNA044&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages with percentages" />
-</p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=HarshNA044&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
